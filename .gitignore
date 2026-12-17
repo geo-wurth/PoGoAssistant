@@ -1,0 +1,51 @@
+# Gradle e artefatos de build
+.gradle/
+build/
+**/build/
+bin/
+gen/
+out/
+release/
+proguard/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# Configurações locais, chaves e segredos
+local.properties
+*.jks
+*.keystore
+*.pepk
+keystore.properties
+google-services.json
+.env
+.env.*
+
+# IDEs (Android Studio / IntelliJ IDEA / VS Code)
+.idea/
+*.iml
+*.ipr
+*.iws
+.navigation/
+captures/
+.externalNativeBuild/
+.cxx/
+.kotlin/
+.vscode/
+
+# Logs e arquivos temporários
+*.log
+*.hprof
+lint/
+*.tmp
+*.bak
+*.swp
+*~
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+Desktop.ini
+ehthumbs.db
